@@ -1,5 +1,9 @@
 ## Tagging
 
+Tagging is not labelling a Repo. Docker tag command is just creating a copy of the image with another repository name.
+If we really want to do version control for images, we should have the version in repository name and NOT rely on tag.
+
+
 HQSML-151665:Step1a pkrish00c$ docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 myimage2            latest              678b27035723        6 minutes ago       99.5 MB
