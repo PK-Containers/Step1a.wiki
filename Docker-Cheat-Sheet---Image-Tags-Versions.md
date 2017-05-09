@@ -27,7 +27,7 @@ python              3.5-alpine          9691bd606b6d        7 days ago          
 
 HQSML-151665:Step1a pkrish00c$ docker tag myimage2 helloworld
 
-**If image name used for tagging is an exiting image name, it will still create a copy of the image.**
+**If image name used for tagging is an existing image name, it will still create a copy of the image.**
 **But existing image will be gone.**
 
 HQSML-151665:Step1a pkrish00c$ docker images
