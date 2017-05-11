@@ -1,5 +1,9 @@
 ## Tagging
 
+https://medium.com/@mccode/the-misunderstood-docker-tag-latest-af3babfd6375
+
+
+
 **Tagging is not labelling a Repo. Docker tag command is just creating a copy of the image with another repository name.**
 
 **If we really want to do version control for images, we should have the version during build in repository name and NOT rely on tag.** 
